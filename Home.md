@@ -9,7 +9,7 @@ QuickTalk is a powerful, scalable and fully customizable forums package for your
 ## System
 * Application language: PHP 7
 * Database supported: MySQL/MariaDB, SQL Server, Postgres, SQLite
-* HTML 5, CSS3, jQuery enhancements
+* HTML 5, CSS3
 * Mail using default php function or smtp server
 
 ## Security and user settings
@@ -35,3 +35,10 @@ QuickTalk is a powerful, scalable and fully customizable forums package for your
 * Support Prefix emoticon
 * Powerful search utility
 * Documents and images upload allowed
+
+## Modules
+Several modules includes
+* RSS (generates xml rss feed for the forum)
+* Antispam (check input against several rules and ip blacklist)
+* GMap (google map API allowing sharing users location)
+* Import/Export
